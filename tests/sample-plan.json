@@ -1,0 +1,71 @@
+{
+  "isSample": true,
+  "name": "Sample house",
+  "units": "imperial",
+  "property": {
+    "lotWidth": 18.288,
+    "lotDepth": 36.576,
+    "zone": "R1",
+    "zoneConfirmed": false,
+    "custom": { "coverage": 35, "roofArea": 50, "front": 6, "rear": 10.5, "interiorSide": 1, "exteriorSide": 4.5, "height": 11 },
+    "cornerSide": "none",
+    "frontFaces": 180,
+    "otherBuildings": 0,
+    "regulatedArea": "unknown",
+    "heritage": "unknown",
+    "easement": "unknown",
+    "septic": "unknown",
+    "fence": true,
+    "driveway": { "x": 9.75, "width": 3.6 }
+  },
+  "house": {
+    "floorHeight": 0.6096,
+    "siding": "lap",
+    "sidingColor": "#d9d6cc",
+    "roofColor": "#4b4f55",
+    "trimColor": "#ffffff",
+    "sections": [
+      { "id": "main", "name": "Main house", "x": 1.8288, "z": 7.3152, "width": 7.9248, "depth": 9.144, "wallHeight": 5.4864, "roof": "gable", "ridge": "side", "pitch": 6, "overhang": 0.4, "garage": false },
+      { "id": "garage", "name": "Garage", "x": 9.7536, "z": 8.2296, "width": 3.6576, "depth": 6.7056, "wallHeight": 2.7432, "roof": "gable", "ridge": "front", "pitch": 6, "overhang": 0.3, "garage": true }
+    ],
+    "openings": [
+      { "section": "main", "wall": "front", "type": "door", "offset": 4.8, "sill": 0, "width": 0.95, "height": 2.1, "bedroom": false },
+      { "section": "main", "wall": "front", "type": "window", "offset": 1, "sill": 0.8, "width": 2.4, "height": 1.4, "bedroom": false },
+      { "section": "main", "wall": "front", "type": "window", "offset": 1.2, "sill": 3.6, "width": 1.4, "height": 1.2, "bedroom": true },
+      { "section": "main", "wall": "front", "type": "window", "offset": 5, "sill": 3.6, "width": 1.4, "height": 1.2, "bedroom": true },
+      { "section": "main", "wall": "back", "type": "patio", "offset": 3, "sill": 0, "width": 1.83, "height": 2.08, "bedroom": false },
+      { "section": "main", "wall": "back", "type": "window", "offset": 6.2, "sill": 1, "width": 1.2, "height": 1.1, "bedroom": false },
+      { "section": "main", "wall": "back", "type": "window", "offset": 1, "sill": 3.75, "width": 1.4, "height": 1.05, "bedroom": true },
+      { "section": "main", "wall": "back", "type": "window", "offset": 5.2, "sill": 3.75, "width": 1.4, "height": 1.05, "bedroom": true },
+      { "section": "main", "wall": "left", "type": "window", "offset": 3.8, "sill": 1, "width": 1, "height": 1.1, "bedroom": false },
+      { "section": "garage", "wall": "front", "type": "garage", "offset": 0.45, "sill": -0.6, "width": 2.75, "height": 2.13, "bedroom": false }
+    ]
+  },
+  "sunroom": {
+    "section": "main",
+    "wall": "back",
+    "offset": 1.2192,
+    "width": 4.8768,
+    "projection": 3.6576,
+    "wallHeight": 2.3,
+    "roof": "shed",
+    "pitch": 2,
+    "overhang": 0.3,
+    "floorHeight": 0.5588,
+    "kneeWall": 0.4572,
+    "walls": { "outer": "glass", "left": "glass", "right": "window" },
+    "door": { "wall": "outer", "offset": 2.9, "width": 1.83 },
+    "guards": true,
+    "heated": false,
+    "foundation": "piers",
+    "foundationDepth": 1.2192,
+    "roofRating": 0,
+    "frameMaterial": "vinyl",
+    "frameColor": "#ffffff",
+    "roofMaterial": "panel",
+    "roofColor": "#e8eaec",
+    "floorMaterial": "vinylPlank",
+    "furniture": true
+  },
+  "costs": { "items": {}, "custom": [], "labour": 0, "contingency": 10, "hst": 13 }
+}

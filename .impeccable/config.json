@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/style.css"
+        ],
+        "createdAt": "2026-12-26T19:50:27.154Z",
+        "reason": "Claude decided: false positive, the flagged tab buttons set border-radius: 0; the bottom border is the selected-tab underline"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "src/ui/style.css"
+        ],
+        "createdAt": "2026-12-28T02:07:28.485Z",
+        "reason": "Claude decided: false positive, the flagged tab buttons set border-radius: 0; the bottom border is the selected-tab underline (file moved from src/style.css)"
+      }
+    ]
+  }
+}
